@@ -11,7 +11,7 @@ public class KokoEatingBananas {
             int mid = left + (right - left) / 2;
             int hoursNeeded = 0;
             for (int pile : piles) {
-                hoursNeeded += Math.ceilDiv(pile, hoursNeeded);
+                hoursNeeded += Math.ceilDiv(pile, mid);
             }
             if (hoursNeeded <= h) {
                 answer = mid;
